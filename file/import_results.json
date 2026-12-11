@@ -11,7 +11,7 @@
       "duration": "02:22",
       "driveLink": "",
       "lyrics": "<center><b>Lyric MilliMax - Li@rs </b>\n        <br>\n        <br>\n\n<b>Romanization</b><br><br>First up, would you lie to me<br> When you don’t feel the same tonight<br> Next up, naega bakkwimyeon<br> neon bakkwin nado joahae jul geoya?<br> Oh, baby, understand<br> I don’t f**k with the liars<br> Oh, baby, understand<br> I don’t f**k with the liars<br> <br> First up, would you lie to me<br> When you don’t feel the same tonight<br> Next up, naega bakkwimyeon<br> neon bakkwin nado joahae jul geoya?<br> Oh, baby, understand<br> I don’t f**k with the liars<br> Oh, baby, understand<br> I don’t f**k with the liars<br> <br> Yeah, I’m okay, I’m okay, I’m okay<br> gwaenchantago malhajiman I’m afraid<br> sasil an gwaenchana soljikhaejilge<br> neoga eomneun ge nahanten neomu janinhae<br> Oh, baby, would you keep your promises, yeah<br> malhae an tteonandago hae jwo<br> Baby, would you keep your promises, yeah<br> malhae an tteonandago hae jwo<br> Oh, my, just tell me what you’re looking for<br> I can give you what you want<br> <br> First up, would you lie to me<br> When you don’t feel the same tonight<br> Next up, naega bakkwimyeon<br> neon bakkwin nado joahae jul geoya?<br> Oh, baby, understand<br> I don’t f**k with the liars<br> Oh, baby, understand<br> I don’t f**k with the liars<br> <br> First up, would you lie to me<br> When you don’t feel the same tonight<br> Next up, naega bakkwimyeon<br> neon bakkwin nado joahae jul geoya?<br> Oh, baby, understand<br> I don’t f**k with the liars<br> Oh, baby, understand<br> I don’t f**k with the liars<br> <br><br><b>Hangeul</b><br><br>First up, would you lie to me<br>\nWhen you don’t feel the same tonight<br>\nNext up, 내가 바뀌면<br>\n넌 바뀐 나도 좋아해 줄 거야?<br>\nOh, baby, understand<br>\nI don’t f**k with the liars<br>\nOh, baby, understand<br>\nI don’t f**k with the liars<br>\n<br>\nFirst up, would you lie to me<br>\nWhen you don’t feel the same tonight<br>\nNext up, 내가 바뀌면<br>\n넌 바뀐 나도 좋아해 줄 거야?<br>\nOh, baby, understand<br>\nI don’t f**k with the liars<br>\nOh, baby, understand<br>\nI don’t f**k with the liars<br>\n<br>\nYeah, I’m okay, I’m okay, I’m okay<br>\n괜찮다고 말하지만 I’m afraid<br>\n사실 안 괜찮아 솔직해질게<br>\n너가 없는 게 나한텐 너무 잔인해<br>\nOh, baby, would you keep your promises, yeah<br>\n말해 안 떠난다고 해 줘<br>\nBaby, would you keep your promises, yeah<br>\n말해 안 떠난다고 해 줘<br>\nOh, my, just tell me what you’re looking for<br>\nI can give you what you want<br>\n<br>\nFirst up, would you lie to me<br>\nWhen you don’t feel the same tonight<br>\nNext up, 내가 바뀌면<br>\n넌 바뀐 나도 좋아해 줄 거야?<br>\nOh, baby, understand<br>\nI don’t f**k with the liars<br>\nOh, baby, understand<br>\nI don’t f**k with the liars<br>\n<br>\nFirst up, would you lie to me<br>\nWhen you don’t feel the same tonight<br>\nNext up, 내가 바뀌면<br>\n넌 바뀐 나도 좋아해 줄 거야?<br>\nOh, baby, understand<br>\nI don’t f**k with the liars<br>\nOh, baby, understand<br>\nI don’t f**k with the liars<br>\n</center>",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/caraaink/meownime@1c2ef1440b13b6cf5a81090e5dd4ef0c74f1278b/cover/rap/MilliMax_Lirs.jpg",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/caraaink/meownime@a5020167484227189004f1be96faedb5334e3d33/cover/rap/MilliMax_Lirs.jpg",
       "bitrate_original": "192",
       "url_original": "",
       "size_original": "3.6 MB",
@@ -23,8 +23,8 @@
     }
   ],
   "meta": {
-    "job_id": "f6bc15122988",
-    "generated_at": "2026-12-11 16:56:13",
+    "job_id": "26fbde2d38fd",
+    "generated_at": "2026-12-11 17:08:03",
     "total": 1,
     "success": 1,
     "failed": 0,
@@ -32,11 +32,11 @@
     "drive_fail": 0
   },
   "logs": [
-    "[16:55:59] Start batch: 1 file(s) — download paralel dulu (anti expired URL)",
-    "[16:56:00] DL OK [1/1] 3925285 bytes",
-    "[16:56:02] TAG OK [1/1] Li@rs",
-    "[16:56:02] Mulai upload ke Google Drive...",
-    "[16:56:13] DRIVE OK: MilliMax - Li@rs.mp3 → (MyDrive/MP3_Batch_Output/MilliMax - Li@rs.mp3)",
-    "[16:56:13] Update GitHub caraaink/meownime/file/import_results.json (1 item + logs)..."
+    "[17:07:53] Start batch: 1 file(s) — download paralel dulu (anti expired URL)",
+    "[17:07:54] DL OK [1/1] 3925285 bytes",
+    "[17:07:57] TAG OK [1/1] Li@rs",
+    "[17:07:57] Mulai upload ke Google Drive...",
+    "[17:08:03] DRIVE OK: MilliMax - Li@rs.mp3 → (MyDrive/MP3_Batch_Output/MilliMax - Li@rs.mp3)",
+    "[17:08:03] Update GitHub caraaink/meownime/file/import_results.json (1 item + logs)..."
   ]
 }
